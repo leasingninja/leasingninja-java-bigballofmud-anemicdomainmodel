@@ -2,7 +2,7 @@ package io.leasingninja.domain;
 
 import java.time.LocalDate;
 
-// TODO: javax or jakarta?
+// javax instead of jakarta on purpose: this incarnation is legacy in its technology, too
 import javax.persistence.Column;
 import javax.persistence.Entity;
 import javax.persistence.Id;

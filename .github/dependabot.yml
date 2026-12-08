@@ -10,11 +10,12 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-
-  - package-ecosystem: "devcontainers"
-    directory: "/"
-    schedule:
-      interval: weekly
+    # This incarnation is legacy on purpose (Java 8, Spring Boot 2, javax.persistence).
+    ignore:
+      - dependency-name: "org.springframework.boot:spring-boot-dependencies"
+        versions: [">= 3"]
+      - dependency-name: "org.junit.jupiter:junit-jupiter"
+        versions: [">= 6"]
 
   - package-ecosystem: "github-actions"
     # Workflow files stored in the default location of `.github/workflows`. (You don't need to specify `/.github/workflows` for `directory`. You can use `directory: "/"`.)

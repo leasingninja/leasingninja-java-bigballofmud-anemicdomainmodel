@@ -22,10 +22,10 @@
 		<surefire.version>3.5.4</surefire.version>
 
 		<!-- Libraries -->
-		<spring.boot.version>4.0.2</spring.boot.version>
+		<spring.boot.version>2.7.18</spring.boot.version>
 
 		<!-- Libraries for test -->
-		<junit.jupiter.version>6.0.2</junit.jupiter.version>
+		<junit.jupiter.version>5.14.5</junit.jupiter.version>
 		<junit.platform.version>1.10.3</junit.platform.version>
 		<assertj.version>3.27.7</assertj.version>
 	</properties>
